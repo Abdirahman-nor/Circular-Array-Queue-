@@ -70,16 +70,16 @@ public class CircularArrayQueue<T> {
             front = (front + 1) % queue.length;
         }
         front = 0;
-        rear = count;                 // next free slot (fixed)
+        rear = count;                
         queue = larger;
     }
 
-    // helpers used to show results in the test
+   
     public int getFront() {
         return front;
     }
 
-    public int getRear() {          // index of the last (newest) element
+    public int getRear() {         
         if (isEmpty())
             return -1;
         return (rear - 1 + queue.length) % queue.length;
